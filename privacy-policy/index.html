@@ -11,13 +11,17 @@
     <link rel="stylesheet" href="../styles.css">
   </head>
   <body>
-    <main class="page">
-      <nav class="top-link" aria-label="Site navigation">
-        <a href="../">Tynaro legal</a>
-      </nav>
+    <header class="site-header">
+      <a class="brand" href="../" aria-label="Tynaro Legal home">
+        <span class="app-mark" aria-hidden="true">T</span>
+        <span>Tynaro Legal</span>
+      </a>
+      <a class="header-link" href="../">Overview</a>
+    </header>
 
+    <main class="page">
       <article class="policy">
-        <header class="hero policy-header">
+        <header class="policy-header">
           <p class="eyebrow">Last updated: July 9, 2026</p>
           <h1>Tynaro Privacy Policy</h1>
           <p class="lede">
@@ -27,7 +31,7 @@
           </p>
         </header>
 
-        <section id="data-stored-on-your-device">
+        <section class="section-card" id="data-stored-on-your-device">
           <h2>Data Stored On Your Device</h2>
           <p>
             Tynaro stores app data locally on your device. This may include:
@@ -52,7 +56,10 @@
           </p>
         </section>
 
-        <section id="accounts-cloud-analytics-ads-and-payments">
+        <section
+          class="section-card"
+          id="accounts-cloud-analytics-ads-and-payments"
+        >
           <h2>Accounts, Cloud, Analytics, Ads, And Payments</h2>
           <p>
             Tynaro does not require an account. Tynaro does not currently use
@@ -61,7 +68,7 @@
           </p>
         </section>
 
-        <section id="backups">
+        <section class="section-card" id="backups">
           <h2>Backups</h2>
           <p>Tynaro backup is user-initiated.</p>
           <ul>
@@ -84,7 +91,7 @@
           </p>
         </section>
 
-        <section id="support">
+        <section class="section-card" id="support">
           <h2>Support</h2>
           <p>
             If you email backup JSON, screenshots, or other app data for
@@ -98,7 +105,7 @@
           </p>
         </section>
 
-        <section id="data-deletion">
+        <section class="section-card" id="data-deletion">
           <h2>Data Deletion</h2>
           <p>
             Tynaro data is stored locally on your device. You can delete local
@@ -109,7 +116,7 @@
           </p>
         </section>
 
-        <section id="training-guidance-only">
+        <section class="section-card" id="training-guidance-only">
           <h2>Training Guidance Only</h2>
           <p>
             Tynaro provides fitness and training guidance based on logged
@@ -120,7 +127,7 @@
           </p>
         </section>
 
-        <section id="changes">
+        <section class="section-card" id="changes">
           <h2>Changes</h2>
           <p>
             This policy may be updated as Tynaro changes. If future versions add
@@ -130,6 +137,14 @@
           </p>
         </section>
       </article>
+
+      <footer class="site-footer">
+        <p>
+          Support and privacy contact:
+          <a href="mailto:tynaro.app@gmail.com">tynaro.app@gmail.com</a>
+        </p>
+        <p>Last updated: July 9, 2026</p>
+      </footer>
     </main>
   </body>
 </html>

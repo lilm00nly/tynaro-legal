@@ -11,34 +11,52 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Tynaro Legal home">
+        <span class="app-mark" aria-hidden="true">T</span>
+        <span>Tynaro Legal</span>
+      </a>
+    </header>
+
     <main class="page">
-      <section class="hero" aria-labelledby="page-title">
-        <p class="eyebrow">Tynaro legal</p>
-        <h1 id="page-title">Privacy Policy</h1>
-        <p class="lede">
-          Tynaro is a local-first, offline workout tracker. It works without an
-          account, backend, cloud sync, analytics, ads, tracking, payments, or
-          subscriptions.
-        </p>
-        <a class="button" href="privacy-policy/">Read the policy</a>
+      <section class="hero-card" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Privacy Policy</p>
+          <h1 id="page-title">Privacy-first workout tracking</h1>
+          <p class="lede">
+            Tynaro stores your training data locally on your device. No account,
+            no tracking, no ads.
+          </p>
+          <a class="button" href="privacy-policy/">Read Privacy Policy</a>
+        </div>
+        <div class="privacy-panel" aria-label="Privacy highlights">
+          <div class="panel-mark">
+            <span class="app-mark app-mark-large" aria-hidden="true">T</span>
+          </div>
+          <p class="panel-title">Local-first and offline</p>
+          <p>
+            Designed to work without a backend, cloud sync, analytics, ads,
+            tracking, payments, or subscriptions.
+          </p>
+        </div>
       </section>
 
       <section class="summary" aria-label="Privacy highlights">
-        <div>
+        <div class="summary-card">
           <h2>Local-first</h2>
           <p>
             Workout data, templates, bodyweight entries, settings, and derived
             training insights are stored on your device.
           </p>
         </div>
-        <div>
+        <div class="summary-card">
           <h2>No tracking</h2>
           <p>
             Tynaro does not use analytics SDKs, advertising SDKs, tracking SDKs,
             payment SDKs, or in-app purchases.
           </p>
         </div>
-        <div>
+        <div class="summary-card">
           <h2>User-controlled backups</h2>
           <p>
             Copy JSON backup and Paste JSON backup are manual actions. Backup
@@ -52,6 +70,7 @@
           Support and privacy contact:
           <a href="mailto:tynaro.app@gmail.com">tynaro.app@gmail.com</a>
         </p>
+        <p>Last updated: July 9, 2026</p>
       </footer>
     </main>
   </body>

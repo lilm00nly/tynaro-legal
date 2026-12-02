@@ -21,7 +21,10 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-block: 22px 12px; }
 .brand { color: var(--text); display: inline-flex; align-items: center; gap: 10px; font-weight: 750; text-decoration: none; white-space: nowrap; }
 .brand:hover { color: var(--text); }
-.app-mark { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; background: var(--accent); color: white; font-size: 1.2rem; }
+.brand-logo { display: block; width: 36px; height: 36px; object-fit: contain; }
+.hero-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.hero-brand img { display: block; width: 48px; height: 48px; object-fit: contain; }
+.hero-brand .eyebrow { margin: 0; }
 .site-nav, .footer-nav { display: flex; gap: 8px 18px; flex-wrap: wrap; }
 .site-nav a, .footer-nav a { color: var(--muted); font-weight: 650; text-decoration: none; }
 .site-nav a:hover, .footer-nav a:hover, .site-nav a[aria-current="page"] { color: var(--accent-dark); text-decoration: underline; }

@@ -11,8 +11,13 @@ Static HTML and local CSS for Tynaro's public legal and support pages. The site 
 | `terms/index.html` | https://lilm00nly.github.io/tynaro-legal/terms/ |
 | `support/index.html` | https://lilm00nly.github.io/tynaro-legal/support/ |
 | `styles.css` | Shared local stylesheet |
+| `assets/tynaro-mark.png` | Local header and homepage logo |
+| `assets/favicon-32.png` | Browser favicon |
+| `assets/apple-touch-icon.png` | Apple touch icon |
 
 The new and revised pages will be public at these URLs only after the owner reviews, commits, and deploys them. The existing privacy URL is retained.
+
+Brand assets are resized copies of the authentic Flutter app assets: `assets/brand/tynaro_mark.png` for the site mark, and `assets/brand/source/tynaro_icon_light_1254.png` for the favicon and Apple touch icon. The source files remain in the separate Flutter repository. The official public Tynaro contact is `tynaroapp@icloud.com`.
 
 ## Preview and deployment
 

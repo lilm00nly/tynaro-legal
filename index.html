@@ -3,75 +3,34 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta
-      name="description"
-      content="Tynaro privacy policy and local-first data handling overview."
-    >
-    <title>Tynaro Privacy</title>
+    <meta name="description" content="Tynaro legal information: privacy, subscriptions, terms of use, and support for the local-first workout app.">
+    <title>Tynaro Legal &amp; Support</title>
+    <link rel="canonical" href="https://lilm00nly.github.io/tynaro-legal/">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="./" aria-label="Tynaro Legal home">
-        <span class="app-mark" aria-hidden="true">T</span>
-        <span>Tynaro Legal</span>
-      </a>
+      <a class="brand" href="./" aria-label="Tynaro Legal home"><span class="app-mark" aria-hidden="true">T</span><span>Tynaro</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./" aria-current="page">Overview</a><a href="privacy-policy/">Privacy</a><a href="terms/">Terms</a><a href="support/">Support</a>
+      </nav>
     </header>
-
-    <main class="page">
-      <section class="hero-card" aria-labelledby="page-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Privacy Policy</p>
-          <h1 id="page-title">Privacy-first workout tracking</h1>
-          <p class="lede">
-            Tynaro stores your training data locally on your device. The current
-            beta has no account, no tracking, and no ads.
-          </p>
-          <a class="button" href="privacy-policy/">Read Privacy Policy</a>
-        </div>
-        <div class="privacy-panel" aria-label="Privacy highlights">
-          <div class="panel-mark">
-            <span class="app-mark app-mark-large" aria-hidden="true">T</span>
-          </div>
-          <p class="panel-title">Local-first and offline-capable</p>
-          <p>
-            Designed to work without a backend, cloud sync, analytics, ads,
-            tracking, payments, or subscriptions in the current beta.
-          </p>
-        </div>
+    <main class="page" id="main">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Legal &amp; support</p>
+        <h1 id="page-title">Everything you need to know about Tynaro</h1>
+        <p class="lede">Privacy, subscriptions, terms, and support — clearly explained.</p>
+        <p>Tynaro keeps your workout records on your device. Apple and RevenueCat handle subscription purchases and access. Firebase tools are integrated, with Analytics and Crashlytics collection disabled by default pending a release privacy decision.</p>
       </section>
-
-      <section class="summary" aria-label="Privacy highlights">
-        <div class="summary-card">
-          <h2>Local-first</h2>
-          <p>
-            Workout data, templates, bodyweight entries, settings, and derived
-            training insights are stored on your device.
-          </p>
-        </div>
-        <div class="summary-card">
-          <h2>No tracking</h2>
-          <p>
-            Tynaro does not use analytics SDKs, advertising SDKs, tracking SDKs,
-            payment SDKs, or in-app purchases.
-          </p>
-        </div>
-        <div class="summary-card">
-          <h2>User-controlled backups</h2>
-          <p>
-            JSON backup/export/import is controlled by you. Backup JSON can
-            contain personal workout and settings data. Android OS-managed
-            backup is intentionally disabled.
-          </p>
-        </div>
+      <section class="card-grid" aria-label="Legal and support pages">
+        <article class="card"><h2>Privacy Policy</h2><p>How local training data, subscriptions, optional diagnostics, backups, and support requests are handled.</p><a href="privacy-policy/">Read the Privacy Policy</a></article>
+        <article class="card"><h2>Terms of Use</h2><p>How Tynaro works, including Pro subscriptions, data backups, and fitness guidance.</p><a href="terms/">Read the Terms of Use</a></article>
+        <article class="card"><h2>Support</h2><p>Find help with workouts, backups, subscriptions, purchases, and privacy requests.</p><a href="support/">Get support</a></article>
       </section>
-
       <footer class="site-footer">
-        <p>
-          Support and privacy contact:
-          <a href="mailto:tynaro.app@gmail.com">tynaro.app@gmail.com</a>
-        </p>
-        <p>Last updated: July 9, 2026</p>
+        <nav class="footer-nav" aria-label="Footer navigation"><a href="./">Overview</a><a href="privacy-policy/">Privacy</a><a href="terms/">Terms</a><a href="support/">Support</a></nav>
+        <p>Contact: <a href="mailto:tynaro.app@gmail.com">tynaro.app@gmail.com</a></p>
       </footer>
     </main>
   </body>
